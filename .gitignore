@@ -1,0 +1,5 @@
+echo build/ > .gitignore
+echo dist/ >> .gitignore
+echo __pycache__/ >> .gitignore
+echo *.spec >> .gitignore
+echo .grabapantalla.json >> .gitignore
